@@ -145,6 +145,19 @@ factures de régularisation 2025 et 2026 (non versionnées : dépôt public). V�
   **Superchargeurs : suivi seulement**, jamais provisionnés sur le compte séparé (ils ne passent pas par le compteur).
   Maquette : carte « Voiture » sur l'accueil ; cartes « Superchargeurs » et « Saisie du mois » dans Recharges.
 
+- ✅ **D25 Contrat 2027 : TotalEnergies myComfort Fixe** (carte de décembre 2026), avec la remise de fidélité
+  **BOOSTFIDELITY65** (65 € + 2,4 c€/kWh TVAC pendant 12 mois, offre valable jusqu'au 05/01/2027). Énergie **25,54 c€/kWh
+  TVAC fixe pendant 1 an**, énergie verte (3,34 c€) comprise ; redevance 90 €/an ; accise 4,47 c€/kWh ; cotisation sur
+  l'énergie 0. Un kWh rechargé ≈ **44,81 c€ TVAC** (20 kWh = 8,97 €). Période supposée **01/01/2027 → 31/12/2027** (à
+  ajuster à la date réelle) ; la carte myComfort Variable s'arrête au 31/12/2026. La remise de fidélité n'est pas
+  provisionnée recharge par recharge : elle revient à la régularisation, comme le surplus solaire.
+  Comparaison du 23/12/2026 (4 100 kWh monohoraire, hors tarif prosumer) : myComfort Fixe + fidélité ≈ 1 778 € la
+  1re année puis ≈ 1 941 € ; Luminus ComfyFlex ≈ 1 764 € puis ≈ 1 988 € ; Luminus Comfy ≈ 1 797 € puis ≈ 2 029 € ;
+  Luminus MaxxFix ≈ 1 956 € ; TotalEnergies myEssential ≈ 2 105 € ; Mega Smart Fixed ≈ 2 142 € puis ≈ 2 814 € ; Mega
+  Cosy Fixed 2Y ≈ 2 496 € puis ≈ 2 671 €. 🔎 **Mega facture un « forfait panneaux solaires » de 9,70 €/kVA/mois** aux
+  clients sous compensation (≈ 640 €/an pour 5,5 kVA). 🔎 Marché : Belpex de novembre 2026 = 232,86 €/MWh ; prix
+  indicatif myComfort Variable de décembre = 33,12 c€/kWh TVAC.
+
 ## Questions ouvertes
 
 À poser à **ORES** :

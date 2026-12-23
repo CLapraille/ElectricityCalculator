@@ -6,7 +6,7 @@ const CARD =
 
 /**
  * TotalEnergies myComfort Variable, Wallonie, ORES Luxembourg, carte d'août 2026,
- * contrat du 01/11/2026 au 31/10/2027.
+ * du 01/11/2026 au 31/12/2026 : remplacée par myComfort Fixe à partir du 01/01/2027 (D25).
  *
  * La carte publie des montants **TVAC** (« TVA 6 % incluse ») ; seules les formules d'énergie sont HTVA.
  * Les montants par kWh sont donc reconvertis en HTVA (incertitude d'arrondi < 0,005 c€/kWh), sauf quand une
@@ -20,7 +20,7 @@ export const myComfortAug2026OresLux: TariffCard = {
   dso: 'ORES (Luxembourg)',
   cardMonth: '2026-08-01',
   validFrom: '2026-11-01',
-  validTo: '2027-10-31',
+  validTo: '2026-12-31',
   energy: {
     single: { coef: 0.1097, addCt: 2.5, index: 'BELPEX_M_RLP' },
     peak: { coef: 0.121, addCt: 2.5, index: 'BELPEX_M_RLP' },

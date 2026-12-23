@@ -9,6 +9,8 @@ import {
 } from './tariff.ts';
 
 export function formulaCtHtva(f: LinearFormula, indices: Indices): number {
+  // Prix fixe (coef = 0) : aucun indice nécessaire.
+  if (f.coef === 0) return f.addCt;
   const index = indices[f.index];
   if (index === undefined) throw new Error(`Indice ${f.index} inconnu`);
   return f.coef * index + f.addCt;
