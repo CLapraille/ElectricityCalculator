@@ -44,6 +44,12 @@ factures de régularisation 2025 et 2026 (non versionnées : dépôt public). V�
   exacte à lire sur l'étiquette), injection max **5,5 kVA** = base du tarif prosumer. Le 1er onduleur était un
   1PH 5000TLM-V3 (non hybride) ; les deux numéros de série commencent pareil, l'actuel est donc probablement de la
   même famille, sans entrée batterie. Pas de batterie, pas de compteur d'énergie relié à l'onduleur.
+- 🔎 **Compteur communicant actif depuis le 27/11/2026** (plus tôt que prévu). Export ORES « Rapport annuel » (CSV,
+  quarts d'heure, registres Prélèvement et Injection, kWh par quart d'heure). Du 27/11 au 20/12/2026 (24 jours, sans la
+  voiture) : **prélèvement 430 kWh (≈ 18 kWh/jour), injection 42 kWh**. Talon de nuit ≈ 0,28 kW ; pointes le matin
+  (7–9 h) et surtout le soir (19–22 h, ≈ 2 kWh/h en moyenne) ; pointe maximale sur un quart d'heure 6,7 kW
+  (30/11 à 21 h). Répartition selon les plages IMPACT supposées (pic 17–22 h, éco 1–7 h et 11–17 h, medium le reste) :
+  pic 40 %, medium 37 %, éco 23 %.
 - 🔎 **Coût marginal d'un kWh** prélevé, indice 114,46 : ≈ **39,1 c€ TVAC** (énergie 15,96 + verte 3,30 + distribution
   11,98 + transport 2,74 + accise 4,88 + cotisation 0,20 + raccordement 0,075). Recharges : 20 kWh = 7,83 € ;
   40 kWh = 15,65 € ; 60 kWh = 23,48 €. +10 €/MWh d'indice = +1,16 c€/kWh.
