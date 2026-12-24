@@ -8,7 +8,7 @@ Décisions : [DECISIONS.md](DECISIONS.md). Modèle repris de HealthMoneyTracker 
 |---|---|---|
 | `domain/` | Règles de calcul pures, sans entrée/sortie, toutes testées. | ✅ v1 |
 | `server/` | BFF Fastify + zod : API de la PWA, récupération des prix Elia et des sessions Zaptec, Cosmos. | à faire |
-| `web/` | PWA (saisie d'une recharge, montant à mettre de côté, bilan, comparaison de contrats). | à faire |
+| `web/` | Application web (React 19 + Vite). Onglet **Historique** : import des rapports de l'onduleur (.xlsx) et de l'export ORES (.csv), données gardées dans le navigateur (en attendant le serveur). | ✅ Historique v1 |
 | `infra/` | Bicep : resource group, budget, identité, conteneur `ec` dans la base `hmt`, Container Apps. | à faire |
 
 ### `domain/src`
@@ -23,6 +23,7 @@ Décisions : [DECISIONS.md](DECISIONS.md). Modèle repris de HealthMoneyTracker 
 | `belpex.ts` | Prix quart-horaires → baseload journalier (heure belge, jours de 92/100 quarts d'heure) → BELPEX_M ou BELPEX_M_RLP. |
 | `compensation.ts` | kWh de recharge facturés avec compensation annuelle (surplus d'abord) et bilan des provisions à la régularisation. |
 | `comparison.ts` | Facture annuelle estimée par carte et coût marginal de la voiture ; classement des contrats. |
+| `history/` | Lecture des fichiers (feuille .xlsx minimale, rapport ZCS, export ORES quart-horaire), agrégation par jour, mois, semaine de 7 jours et année, puissance de nuit, comparaison du mois avec l'an passé. |
 | `fixtures/` | Carte myComfort août 2026 ORES Luxembourg ; chiffres annuels du foyer (sans identifiant). |
 
 ## Flux prévus
@@ -38,6 +39,8 @@ Décisions : [DECISIONS.md](DECISIONS.md). Modèle repris de HealthMoneyTracker 
 
 ```bash
 npm install
+npm run dev        # application web sur http://localhost:5173
+npm run build      # version statique dans web/dist
 npm test
 npm run typecheck
 npm run lint

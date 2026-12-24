@@ -164,6 +164,14 @@ factures de régularisation 2025 et 2026 (non versionnées : dépôt public). V�
   clients sous compensation (≈ 640 €/an pour 5,5 kVA). 🔎 Marché : Belpex de novembre 2026 = 232,86 €/MWh ; prix
   indicatif myComfort Variable de décembre = 33,12 c€/kWh TVAC.
 
+- ✅ **D26 Historique v1** (`web/`, `domain/src/history/`) : premier écran réel de l'app. Import des rapports
+  « report-aggregate » de l'onduleur ZCS (.xlsx, lus sans bibliothèque Excel) et de l'export quart-horaire ORES (.csv,
+  Windows-1252). Données gardées **dans le navigateur** (localStorage, seulement dates et kWh, ni EAN ni numéro de
+  compteur) en attendant le serveur et Cosmos (D8) : rien n'est envoyé. Cartes : comparaison du mois avec l'an passé
+  (production, prélèvement), tableau par année, consommation de nuit (médiane 1 h – 6 h des 14 dernières nuits, chiffrée
+  au prix myComfort Fixe), production par mois, bilan mensuel dépliable mois → semaines → jours. « Maison » n'est
+  calculée que les jours où l'onduleur et le compteur sont tous deux importés.
+
 ## Questions ouvertes
 
 À poser à **ORES** :

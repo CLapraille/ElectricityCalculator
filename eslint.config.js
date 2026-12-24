@@ -12,7 +12,11 @@ export default tseslint.config(
     },
   },
   {
-    files: ['*.ts', '*.js'],
+    files: ['*.ts', '*.js', 'web/vite.config.ts'],
     languageOptions: { globals: globals.node },
+  },
+  {
+    files: ['web/src/**/*.{ts,tsx}'],
+    languageOptions: { globals: globals.browser },
   },
 );

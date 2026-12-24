@@ -6,3 +6,4 @@ export * from './dates.ts';
 export * from './money.ts';
 export * from './price.ts';
 export * from './tariff.ts';
+export * from './history/index.ts';
